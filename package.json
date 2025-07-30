@@ -1,0 +1,22 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "@babel/preset-env": "^7.28.0",
+    "@tailwindcss/postcss": "^4.1.11",
+    "babel-jest": "^30.0.5",
+    "jest": "^30.0.5",
+    "supertest": "^7.1.4"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.0",
+    "mongodb": "^6.17.0",
+    "mongoose": "^8.16.4",
+    "vite": "^7.0.6"
+  },
+  "scripts": {
+    "start": "node backend/server.js",
+    "start-backend": "node backend/server.js",
+    "start-frontend": "vite",
+    "dev": "concurrently \"npm run start-backend\" \"npm run start-frontend\""
+  }
+}
