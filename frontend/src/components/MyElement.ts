@@ -12,9 +12,9 @@ export class MyElement extends LitElement {
   render() {
     return html`
       <div class="card">
-        <h1>\${this.greeting}, Lit!</h1>
-        <button @click=\${this._onClick} part="button">
-          Click Count: \${this.count}
+        <h1>${this.greeting}, Lit!</h1>
+        <button @click=${this._onClick} part="button">
+          Click Count: ${this.count}
         </button>
       </div>
     `;
@@ -24,7 +24,7 @@ export class MyElement extends LitElement {
     this.count++;
   }
 
-  static styles = css\`
+  static styles = css`
     :host {
       max-width: 1280px;
       margin: 0 auto;
@@ -50,5 +50,5 @@ export class MyElement extends LitElement {
     button:hover {
       border-color: #646cff;
     }
-  \`;
+  `;
 }
